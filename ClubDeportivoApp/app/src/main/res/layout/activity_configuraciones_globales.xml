@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#1E1E1E">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Configuraciones Globales"
+            android:textSize="24sp"
+            android:textColor="#FFFFFF"
+            android:layout_gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <ListView
+            android:id="@+id/listViewConfiguraciones"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="#2D2D2D"
+            android:divider="#555555"
+            android:dividerHeight="1dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Clave"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="4dp"/>
+        <EditText
+            android:id="@+id/txtClave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ej: monto_cuota_mensual"
+            android:backgroundTint="#4A90E2"
+            android:textColorHint="#AAAAAA"
+            android:textColor="#FFFFFF"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Valor"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="4dp"/>
+        <EditText
+            android:id="@+id/txtValor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ej: 5000"
+            android:inputType="numberDecimal"
+            android:backgroundTint="#4A90E2"
+            android:textColorHint="#AAAAAA"
+            android:textColor="#FFFFFF"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Descripción"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="4dp"/>
+        <EditText
+            android:id="@+id/txtDescripcionConfig"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ej: Monto de la cuota mensual"
+            android:backgroundTint="#4A90E2"
+            android:textColorHint="#AAAAAA"
+            android:textColor="#FFFFFF"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            android:layout_marginBottom="16dp"/>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:rowCount="2"
+            android:alignmentMode="alignMargins"
+            android:columnOrderPreserved="false"
+            android:layout_marginTop="8dp">
+
+            <Button
+                android:id="@+id/btnAgregarConfig"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="AGREGAR"
+                android:backgroundTint="#2E8B57"
+                android:textColor="#FFFFFF"
+                android:paddingTop="12dp"
+                android:paddingBottom="12dp"
+                android:layout_margin="4dp"/>
+
+            <Button
+                android:id="@+id/btnEditarConfig"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="EDITAR"
+                android:backgroundTint="#F4A261"
+                android:textColor="#FFFFFF"
+                android:paddingTop="12dp"
+                android:paddingBottom="12dp"
+                android:layout_margin="4dp"/>
+
+            <Button
+                android:id="@+id/btnEliminarConfig"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="ELIMINAR"
+                android:backgroundTint="#E24A4A"
+                android:textColor="#FFFFFF"
+                android:paddingTop="12dp"
+                android:paddingBottom="12dp"
+                android:layout_margin="4dp"/>
+
+            <Button
+                android:id="@+id/btnCerrarConfig"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="CERRAR"
+                android:backgroundTint="#C0392B"
+                android:textColor="#FFFFFF"
+                android:paddingTop="12dp"
+                android:paddingBottom="12dp"
+                android:layout_margin="4dp"/>
+
+        </GridLayout>
+
+    </LinearLayout>
+</ScrollView>

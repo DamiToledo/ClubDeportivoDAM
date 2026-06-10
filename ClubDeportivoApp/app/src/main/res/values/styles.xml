@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AlertDialogOscuro" parent="Theme.MaterialComponents.Dialog.Alert">
+        <item name="android:background">#2D2D2D</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:textColorSecondary">#AAAAAA</item>
+        <item name="colorAccent">#4A90E2</item>
+        <item name="android:buttonBarPositiveButtonStyle">@style/PositiveButtonStyle</item>
+        <item name="android:buttonBarNegativeButtonStyle">@style/NegativeButtonStyle</item>
+        <item name="android:buttonBarNeutralButtonStyle">@style/NeutralButtonStyle</item>
+    </style>
+
+    <!-- Estilo para botón positivo (Sí, Aceptar, Continuar) -->
+    <style name="PositiveButtonStyle" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:textColor">#4A90E2</item>
+
+    </style>
+
+    <!-- Estilo para botón negativo (No, Cancelar) -->
+    <style name="NegativeButtonStyle" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:textColor">#AAAAAA</item>   <!-- Gris claro -->
+    </style>
+
+    <!-- Estilo para botón neutral (Ok, Cerrar) -->
+    <style name="NeutralButtonStyle" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:textColor">#2E8B57</item>   <!-- Verde mar -->
+    </style>
+</resources>

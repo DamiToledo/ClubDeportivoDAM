@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#1E1E1E">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Gestión de Actividades"
+            android:textSize="24sp"
+            android:textColor="#FFFFFF"
+            android:layout_gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Lista de actividades -->
+        <ListView
+            android:id="@+id/listViewActividades"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="#2D2D2D"
+            android:divider="#555555"
+            android:dividerHeight="1dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Formulario para agregar nueva actividad -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nueva actividad"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/etNombreNuevo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nombre"
+            android:backgroundTint="#4A90E2"
+            android:textColorHint="#AAAAAA"
+            android:textColor="#FFFFFF"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/etDescripcionNuevo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Descripción"
+            android:backgroundTint="#4A90E2"
+            android:textColorHint="#AAAAAA"
+            android:textColor="#FFFFFF"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/etCostoNuevo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Costo"
+            android:inputType="numberDecimal"
+            android:backgroundTint="#4A90E2"
+            android:textColorHint="#AAAAAA"
+            android:textColor="#FFFFFF"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Cuadrícula 2x2 con los 4 botones -->
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:rowCount="2"
+            android:alignmentMode="alignMargins"
+            android:columnOrderPreserved="false"
+            android:layout_marginTop="8dp">
+
+            <Button
+                android:id="@+id/btnAgregarActividad"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="AGREGAR"
+                android:backgroundTint="#2E8B57"
+                android:textColor="#FFFFFF"
+                android:paddingTop="12dp"
+                android:paddingBottom="12dp"
+                android:layout_margin="4dp"/>
+
+            <Button
+                android:id="@+id/btnEditarActividad"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="EDITAR"
+                android:backgroundTint="#F4A261"
+                android:textColor="#FFFFFF"
+                android:paddingTop="12dp"
+                android:paddingBottom="12dp"
+                android:layout_margin="4dp"/>
+
+            <Button
+                android:id="@+id/btnEliminarActividad"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="ELIMINAR"
+                android:backgroundTint="#E24A4A"
+                android:textColor="#FFFFFF"
+                android:paddingTop="12dp"
+                android:paddingBottom="12dp"
+                android:layout_margin="4dp"/>
+
+            <Button
+                android:id="@+id/btnCerrarGestionActividades"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="CERRAR"
+                android:backgroundTint="#C0392B"
+                android:textColor="#FFFFFF"
+                android:paddingTop="12dp"
+                android:paddingBottom="12dp"
+                android:layout_margin="4dp"/>
+
+        </GridLayout>
+
+    </LinearLayout>
+</ScrollView>

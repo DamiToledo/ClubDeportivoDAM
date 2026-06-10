@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Opciones para el Spinner de Concepto -->
+    <string-array name="conceptos_array">
+        <item>Cuota Mensual</item>
+        <item>Acceso Diario</item>
+    </string-array>
+
+    <!-- Opciones para el Spinner de Forma de pago -->
+    <string-array name="formas_pago_array">
+        <item>Efectivo</item>
+        <item>3 cuotas</item>
+        <item>6 cuotas</item>
+        <item>9 cuotas</item>
+        <item>Transferencia</item>
+    </string-array>
+
+    <!-- Opciones para el Spinner de Actividades (opcional, de ejemplo) -->
+    <string-array name="actividades_array">
+        <item>Ninguna</item>
+        <item>Natación</item>
+        <item>Fútbol</item>
+        <item>Yoga</item>
+        <item>Musculación</item>
+    </string-array>
+
+
+
+        <string-array name="roles_array">
+            <item>Administrador</item>
+            <item>Recepcionista</item>
+        </string-array>
+
+</resources>

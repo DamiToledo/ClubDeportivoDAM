@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp"
+    android:background="#1E1E1E">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Menú Principal"
+        android:textSize="28sp"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="48dp"/>
+
+    <Button
+        android:id="@+id/btnInscripcion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Inscripción"
+        android:backgroundTint="#4A90E2"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnRegistroPagos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Registro de pagos"
+        android:backgroundTint="#4A90E2"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnGestionPersonas"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Gestión de personas"
+        android:backgroundTint="#4A90E2"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnGestionActividades"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Gestión de actividades"
+        android:backgroundTint="#4A90E2"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnListadoMorosos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Listado de morosos"
+        android:backgroundTint="#4A90E2"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnConfiguraciones"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Configuraciones globales"
+        android:backgroundTint="#4A90E2"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnGestionUsuarios"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Gestión de usuarios"
+        android:backgroundTint="#4A90E2"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnCerrarSesion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cerrar sesión"
+        android:backgroundTint="#E24A4A"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>
